@@ -1,0 +1,30 @@
+# Python virtual environment
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+
+# Databases & local configs
+**/*.db
+**/*.sqlite3
+**/.env
+**/.env.*
+!**/.env.example
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Flutter/Dart builds (in case they are not covered by nested gitignores)
+**/build/
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/flutter_export_environment.sh
+**/Generated.xcconfig
+**/flutter_plugin_registrant.h
